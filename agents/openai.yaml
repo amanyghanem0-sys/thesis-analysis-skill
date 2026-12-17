@@ -1,0 +1,5 @@
+interface:
+  display_name: Academic Thesis Analysis V2
+  short_description: Analyze academic theses
+  default_prompt: Use $tahleel-rasael-elmiya-v2 to analyze the attached theses and
+    link each objective and hypothesis to its evidence.
